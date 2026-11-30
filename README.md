@@ -37,7 +37,7 @@ End-to-end analysis of 3,900 retail purchases: data cleaning in **Python**, busi
 - Created `age_group` (quartiles: 18-31, 32-44, 45-57, 58-70) and `purchase_frequency_days`
 - Confirmed `promo_code_used` was identical to `discount_applied` and dropped it
 
-**2. SQL analysis (PostgreSQL)** - queries are in [`analysis_queries.sql`](analysis_sql_queries.sql)
+**2. SQL analysis (PostgreSQL)** - queries are in [`analysis_sql_queries.sql`](analysis_sql_queries.sql)
 - Revenue by gender, age group and subscription status
 - Average spend by shipping type
 - Top-rated products, top 3 products per category (window function)
@@ -103,9 +103,9 @@ customer_behaviour_analysis/
    cd customer_behaviour_analysis
    pip install -r requirements.txt
    ```
-2. Open `notebooks/customer_shopping_behaviour_analysis.ipynb` and run the cells in order.
+2. Open `customer_shopping_behaviour_analysis.ipynb` and run the cells in order.
 3. To load the cleaned data into PostgreSQL, create a database named `customer_behaviour`, then set your connection details( username and password). The notebook creates the `customer` table.
-4. Run the queries in `sql/analysis_queries.sql` in any PostgreSQL client.
+4. Run the queries in `analysis_sql_queries.sql` in any PostgreSQL client.
 5. Open the `.pbix` file in Power BI Desktop (Windows) to explore the dashboard.
 
 ## Author
