@@ -16,7 +16,7 @@ End-to-end analysis of 3,900 retail purchases: data cleaning in **Python**, busi
 
 ## Dataset
 
-- **Source:** Kaggle
+- **Source:** https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI/blob/main/customer_shopping_behavior.csv
 - **Size:** 3,900 rows, 18 columns (customer demographics, purchase details, shopping behavior)
 - **Note:** the data appears synthetic (for example, previous purchases are spread evenly from 1 to 50), so results show the analysis method more than real-world customer behavior.
 
